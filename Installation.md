@@ -1,7 +1,7 @@
 #Installation (for Laravel 5)
 ##Requirements
 Before proceeding with the installation you need an active version of Laravel 5 whith this modules:
-* [**laravelcollective/html**](https://laravelcollective.com/docs/5.1/html#installation)
+* [**laravelcollective/html**](https://laravelcollective.com/docs/5.2/html#installation)
 
 ##Install with composer
 1. Require with composer
