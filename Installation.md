@@ -8,7 +8,6 @@ Before proceeding with the installation you need an active version of Laravel 5 
 ```shell
 composer require plokko/formbuilder
 ```
-
 2. Add the provider and facades in the app config file
 /config/app.php
 ```php
@@ -28,7 +27,6 @@ composer require plokko/formbuilder
 ]
 //....
 ```
-
 3. (Optional) Publish the configuration file
 
 To publish the config file for future customization run the Laravel publish command
