@@ -1,29 +1,28 @@
 #Basic usage
+##Declare a new instance
 
-* create the **FormBuilder** instance
- First create a new instance of **FormBuilder** in your view with the *make* command and assign it to a variable
- ```php
- <?php
- $fb=FormBuilder::make(['route'=>route('my.destination.route')]);
- ```
+Create a new **FormBuilder** instance using the *make* command and assign it to a variable
+```php
+<?php
+$fb=FormBuilder::make(['route'=>route('my.destination.route')]);
+```
 The *make* function accepts the same parameters as **laravelcollective/html** [**Form::open**](https://laravelcollective.com/docs/5.2/html#opening-a-form)
 
-* declaring the fields
+##Declaring the fields
 You can then add fields using the requested field type as method name and field name as value
 ```php
 $fb->text('text_field'); //Input field (type=text)
 $fb->email('email_field);//Email input field (type=email)
 $fb->textarea('message');//Textarea_
 ```
-
-* Accessing the fields
-
-To set the options to the field you can access the field when declared
+The form field values are designed to be set with funtion following the [Fluid inteface pattern](https://en.wikipedia.org/wiki/Fluent_interface) like in the following example:
 ```php
 $fb->text('field_required')->required()->addClass('required_field');
 ```
 
-or you can retrieve it later by accessing it by name as a parameter or array
+##Accessing the fields
+
+You can retrieve previusly declared fields by accessing the form as a parameter or array
 ```php
 $fb->field_required->value('My value');
 $fb['field_required']->addClass('my-other-class');
