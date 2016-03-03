@@ -8,10 +8,6 @@ Before proceeding with the installation you need an active version of Laravel 5 
 ```shell
 composer require plokko/formbuilder
 ```
-and then publish the default views and config files
-```shell
-php artisan vendor:publish
-```
 
 2. Add the provider and facades in the app config file
 /config/app.php
@@ -30,7 +26,12 @@ php artisan vendor:publish
     'FormBuilder'=> plokko\FormBuilder\Facades\FormBuilder::class,
     //...
 ]
-//.....
+//....
+```
 
+3. (Optional) Publish the configuration file
 
+To publish the config file for future customization run the Laravel publish command
+```shell
+php artisan vendor:publish
 ```
