@@ -35,7 +35,7 @@ $fb->undeclared_field->value(1);
 $fb->text('undeclared_field')->value(1);
 ```
 
-* Render the form
+##Render the form
 
 To render the form you should first open and close the form using the *openForm()* and *closeForm()* functions, rendering the fields with the *render()* function between them.
 
