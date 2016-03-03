@@ -1,11 +1,11 @@
 #Basic usage
 
 * create the **FormBuilder** instance
-First create a new instance of **FormBuilder** in your view with the *make* command and assign it to a variable
-```php
-<?php
-$fb=FormBuilder::make(['route'=>route('my.destination.route')]);
-```
+ First create a new instance of **FormBuilder** in your view with the *make* command and assign it to a variable
+ ```php
+ <?php
+ $fb=FormBuilder::make(['route'=>route('my.destination.route')]);
+ ```
 The *make* function accepts the same parameters as **laravelcollective/html** [**Form::open**](https://laravelcollective.com/docs/5.2/html#opening-a-form)
 
 * declaring the fields
